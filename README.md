@@ -1,0 +1,2 @@
+# HR-Employee-Attrition-Retention-Analytics-Project
+Interactive HR Analytics Dashboard using Microsoft Power BI to analyze employee attrition, workforce demographics, compensation, job satisfaction, and retention. Identifies high-risk employee segments, explores factors associated with turnover, and delivers key actionable insights to support data-driven HR decisions and improve workforce stability.
